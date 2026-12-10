@@ -1,0 +1,9 @@
+---
+import Studio from '../components/Studio';
+import '../styles/global.css';
+---
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="theme-color" content="#822b50"/><meta name="description" content="Crea códigos QR personalizados, gratis y sin registro. Añade colores, logotipos e iconos sociales."/><link rel="icon" href="/favicon.svg" type="image/svg+xml"/><link rel="manifest" href="/manifest.webmanifest"/><link rel="apple-touch-icon" href="/icon-192.png"/><title>OddQR — Estudio de códigos QR</title></head>
+<body><Studio client:only="react" /><script>if(import.meta.env.PROD && "serviceWorker" in navigator){window.addEventListener("load",()=>{navigator.serviceWorker.register("/sw.js").catch(()=>{})})}</script></body>
+</html>
